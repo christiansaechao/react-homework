@@ -4,7 +4,7 @@ function App() {
   return (
     <main className="min-h-screen bg-gray-50 p-8">
       <h1 className="text-3xl font-bold">SummitGear Market</h1>
-      <p className="text-gray-600">Open the tickets folder to get started.</p>
+      <p className="text-gray-600">Open the tickets folder to get started. test</p>
     </main>
   );
 }
